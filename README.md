@@ -1,4 +1,4 @@
-# TransGraphASD: Official Code Repository
+# TransGraphASD
 
 This repository contains the official PyTorch implementation for the paper "TransGraphASD: Attention-Guided Graph-Transformer for Autism Spectrum Disorder Prediction". The code is structured in a modular and reproducible framework for training and evaluating the TransGraphASD model, its ablated variants, and for generating all figures used in the paper.
 
